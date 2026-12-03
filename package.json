@@ -1,0 +1,47 @@
+{
+  "name": "access-atlas",
+  "version": "0.1.0",
+  "description": "Keyboard- and screen-reader-first map of California counties: geographic arrow-key navigation, a synced data table, point-in-county lookup and CSV choropleths",
+  "scripts": {
+    "dev": "vite --port 5198 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5199 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "playwright test",
+    "data": "node scripts/build-data.ts"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "d3-geo": "^3.1.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "topojson-client": "^3.1.0",
+    "us-atlas": "^3.0.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.14",
+    "@types/d3-geo": "^3.1.1",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/topojson-client": "^3.1.5",
+    "@types/topojson-specification": "^1.0.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "axe-core": "^4.14.1",
+    "jsdom": "^29.1.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  }
+}
